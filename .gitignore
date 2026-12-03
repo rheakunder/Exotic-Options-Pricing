@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# macOS & Jupyter
+.DS_Store
+.ipynb_checkpoints/
+
+# Training logs, model checkpoints, and generated plots
+deep_ppde/numerical_results/
+*.pth.tar
+*.npy
+*.docx
+*.zip
